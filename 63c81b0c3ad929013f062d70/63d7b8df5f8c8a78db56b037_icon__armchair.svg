@@ -1,0 +1,41 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 11.256C23.984 10.328 23.696 9.532 23.136 8.868C22.576 8.204 21.864 7.776 21 7.584V7.488C20.952 5.376 20.22 3.612 18.804 2.196C17.388 0.779999 15.616 0.048 13.488 0H10.488C8.376 0.048 6.612 0.779999 5.196 2.196C3.78 3.612 3.048 5.376 3 7.488V7.584C2.136 7.776 1.424 8.204 0.864 8.868C0.304 9.532 0.016 10.328 0 11.256C0 11.912 0.148 12.508 0.444 13.044C0.74 13.58 1.144 14.016 1.656 14.352C1.56 14.544 1.504 14.76 1.488 15V21C1.504 21.432 1.652 21.784 1.932 22.056C2.212 22.328 2.568 22.472 3 22.488H3.744V24H5.256V22.488H18.744V24H20.256V22.488H21C21.432 22.472 21.784 22.328 22.056 22.056C22.328 21.784 22.472 21.432 22.488 21V15C22.488 14.76 22.44 14.544 22.344 14.352C22.856 14.016 23.26 13.58 23.556 13.044C23.852 12.508 24 11.912 24 11.256ZM4.488 7.488C4.536 5.792 5.124 4.38 6.252 3.252C7.38 2.124 8.792 1.536 10.488 1.488H13.488C15.2 1.536 16.616 2.124 17.736 3.252C18.856 4.38 19.44 5.792 19.488 7.488V7.584C18.624 7.776 17.912 8.204 17.352 8.868C16.792 9.532 16.504 10.328 16.488 11.256C16.504 11.672 16.584 12.072 16.728 12.456C16.008 12.328 15.248 12.22 14.448 12.132C13.648 12.044 12.832 12 12 12C11.168 12 10.352 12.044 9.552 12.132C8.752 12.22 7.992 12.328 7.272 12.456C7.416 12.072 7.488 11.672 7.488 11.256C7.472 10.328 7.188 9.532 6.636 8.868C6.084 8.204 5.368 7.776 4.488 7.584V7.488ZM1.488 11.256C1.504 10.616 1.724 10.084 2.148 9.66C2.572 9.236 3.104 9.024 3.744 9.024C4.384 9.024 4.916 9.236 5.34 9.66C5.764 10.084 5.976 10.612 5.976 11.244C5.976 11.876 5.764 12.404 5.34 12.828C4.916 13.252 4.384 13.464 3.744 13.464C3.104 13.464 2.572 13.252 2.148 12.828C1.724 12.404 1.504 11.88 1.488 11.256ZM21 20.256C21 20.464 20.928 20.64 20.784 20.784C20.64 20.928 20.464 21 20.256 21H3.744C3.536 21 3.36 20.928 3.216 20.784C3.072 20.64 3 20.464 3 20.256V15.744C3 15.536 3.072 15.36 3.216 15.216C3.36 15.072 3.536 15 3.744 15C4.528 14.984 5.208 14.784 5.784 14.4C6.584 14.176 7.524 13.972 8.604 13.788C9.684 13.604 10.816 13.512 12 13.512C13.184 13.512 14.316 13.604 15.396 13.788C16.476 13.972 17.416 14.168 18.216 14.376C18.808 14.776 19.488 14.984 20.256 15C20.464 15 20.64 15.072 20.784 15.216C20.928 15.36 21 15.536 21 15.744V20.256ZM20.256 13.488C19.616 13.472 19.084 13.252 18.66 12.828C18.236 12.404 18.024 11.876 18.024 11.244C18.024 10.612 18.236 10.084 18.66 9.66C19.084 9.236 19.616 9.024 20.256 9.024C20.896 9.024 21.424 9.236 21.84 9.66C22.256 10.084 22.464 10.612 22.464 11.244C22.464 11.876 22.252 12.404 21.828 12.828C21.404 13.252 20.88 13.472 20.256 13.488Z" fill="white"/>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</svg>

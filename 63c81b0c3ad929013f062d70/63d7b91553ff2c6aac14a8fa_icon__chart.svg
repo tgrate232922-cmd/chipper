@@ -1,0 +1,41 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M23.256 0H21H0.744C0.536 0 0.36 0.0820985 0.216 0.246295C0.072 0.410491 0 0.615735 0 0.862029C0 1.10832 0.072 1.31357 0.216 1.47776C0.36 1.64196 0.536 1.72406 0.744 1.72406H1.488V17.1038C1.504 17.5963 1.652 18.0023 1.932 18.3215C2.212 18.6408 2.568 18.8096 3 18.8278H9.48L7.608 22.7412C7.496 22.9418 7.468 23.1471 7.524 23.3569C7.58 23.5667 7.712 23.7309 7.92 23.8495C8.128 23.9681 8.34 24 8.556 23.9453C8.772 23.8905 8.936 23.7628 9.048 23.5621L11.136 19.1836C11.2 19.0559 11.232 18.9373 11.232 18.8278H12.768C12.768 18.9373 12.8 19.0559 12.864 19.1836L14.952 23.5621C15.064 23.7628 15.228 23.8905 15.444 23.9453C15.66 24 15.868 23.9681 16.068 23.8495C16.268 23.7309 16.4 23.5667 16.464 23.3569C16.528 23.1471 16.504 22.9418 16.392 22.7412L14.52 18.8278H21C21.432 18.8096 21.784 18.6408 22.056 18.3215C22.328 18.0023 22.472 17.5963 22.488 17.1038V1.72406H23.256C23.464 1.72406 23.64 1.64196 23.784 1.47776C23.928 1.31357 24 1.10832 24 0.862029C24 0.615735 23.928 0.410491 23.784 0.246295C23.64 0.0820985 23.464 0 23.256 0ZM21 3.42075V16.2554C21 16.4926 20.928 16.6933 20.784 16.8575C20.64 17.0217 20.464 17.1038 20.256 17.1038H3.744C3.536 17.1038 3.36 17.0217 3.216 16.8575C3.072 16.6933 3 16.4926 3 16.2554V2.57241V1.72406H3.744H20.256H21V3.42075ZM19.128 5.09008C18.936 4.96237 18.744 4.93045 18.552 4.9943C18.36 5.05815 18.208 5.19042 18.096 5.39111L13.464 10.2349L9.816 7.252C9.72 7.0878 9.588 6.97377 9.42 6.90992C9.252 6.84607 9.08 6.83238 8.904 6.86887L8.712 6.9236C8.696 6.94185 8.68 6.95097 8.664 6.95097L8.64 6.97834C8.576 7.01482 8.524 7.05587 8.484 7.10148C8.444 7.14709 8.408 7.19726 8.376 7.252L4.608 12.3968C4.496 12.6157 4.468 12.8347 4.524 13.0536C4.58 13.2725 4.7 13.4458 4.884 13.5735C5.068 13.7013 5.256 13.7286 5.448 13.6556C5.64 13.5827 5.792 13.4458 5.904 13.2452L9.216 8.75713L12.696 11.5758C12.776 11.7035 12.88 11.8039 13.008 11.8769L13.128 12.041C13.32 12.1505 13.512 12.1733 13.704 12.1095C13.896 12.0456 14.048 11.9133 14.16 11.7127L19.392 6.26682C19.504 6.04789 19.532 5.82896 19.476 5.61003C19.42 5.39111 19.304 5.21779 19.128 5.09008Z" fill="white"/>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</svg>
